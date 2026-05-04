@@ -1,0 +1,89 @@
+{
+  "name": "OR",
+  "title": "The Special Lieutenant",
+  "sprite_size": [
+    96,
+    96
+  ],
+  "scale": 2,
+  "stats": {
+    "hp": 100,
+    "speed": 6,
+    "attack": 7,
+    "defense": 7
+  },
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 7,
+      "fps": 8
+    },
+    "walk": {
+      "row": 1,
+      "frames": 8,
+      "fps": 12
+    },
+    "attack": {
+      "row": 2,
+      "frames": 8,
+      "fps": 14
+    },
+    "hit": {
+      "row": 3,
+      "frames": 5,
+      "fps": 12
+    },
+    "special": {
+      "row": 4,
+      "frames": 8,
+      "fps": 14
+    },
+    "victory": {
+      "row": 5,
+      "frames": 6,
+      "fps": 8
+    },
+    "death": {
+      "row": 6,
+      "frames": 8,
+      "fps": 10
+    },
+    "dash": {
+      "row": 7,
+      "frames": 5,
+      "fps": 18
+    }
+  },
+  "moves": {
+    "binding_verdict": {
+      "damage": 20,
+      "anim": "special",
+      "range": "mid",
+      "flash_color": [
+        255,
+        220,
+        0
+      ]
+    },
+    "evidence_shot": {
+      "damage": 12,
+      "anim": "attack",
+      "range": "far",
+      "flash_color": [
+        200,
+        200,
+        255
+      ]
+    },
+    "authority_beam": {
+      "damage": 35,
+      "anim": "special",
+      "range": "mid",
+      "flash_color": [
+        255,
+        255,
+        255
+      ]
+    }
+  }
+}

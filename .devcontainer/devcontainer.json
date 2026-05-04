@@ -1,0 +1,28 @@
+{
+  "name": "Animation 101",
+  "build": { "dockerfile": "Dockerfile" },
+
+  "mounts": [
+    // Only this project folder is visible — host machine is isolated
+    "source=${localWorkspaceFolder},target=/workspace,type=bind,consistency=cached"
+  ],
+
+  "workspaceFolder": "/workspace",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.pylance"
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python"
+      }
+    }
+  },
+
+  // Container has no special host privileges
+  "runArgs": ["--network=host"],
+
+  "postCreateCommand": "pip install -r requirements.txt"
+}

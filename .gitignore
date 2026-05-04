@@ -1,0 +1,22 @@
+# Generated frames and video
+output/frames/
+output/*.mp4
+output/*.webm
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Preview strips (generated)
+preview_bands/
+
+# Large source zip (already processed)
+*.zip
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
